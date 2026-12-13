@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-12T22:53:04.232227+00:00",
+  "fetched_at": "2026-12-13T22:29:59.341868+00:00",
   "source": "Summit County Clerk of Courts - Civil Division",
   "date_range": {
-    "from": "2026-12-05",
-    "to": "2026-12-12"
+    "from": "2026-12-06",
+    "to": "2026-12-13"
   },
   "total": 339,
   "with_address": 28,
