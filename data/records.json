@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-27T14:10:09.095146+00:00",
+  "fetched_at": "2026-12-28T17:26:51.316773+00:00",
   "source": "Summit County Clerk of Courts - Civil Division",
   "date_range": {
-    "from": "2026-12-20",
-    "to": "2026-12-27"
+    "from": "2026-12-21",
+    "to": "2026-12-28"
   },
-  "total": 10,
-  "with_address": 3,
+  "total": 11,
+  "with_address": 4,
   "records": [
     {
       "doc_num": "CV-2026-12-5644",
@@ -54,6 +54,33 @@
       "mail_city": "Bay Village",
       "mail_state": "OH",
       "mail_zip": "44140",
+      "score": 70,
+      "flags": [
+        "Pre-foreclosure",
+        "Individual defendant",
+        "New this week",
+        "Address captured"
+      ]
+    },
+    {
+      "doc_num": "CV-2026-12-5663",
+      "doc_type": "FORECLOSURE COMPLAINT",
+      "filed": "2026-12-21",
+      "cat": "foreclosure",
+      "cat_label": "Foreclosure Complaint",
+      "owner": "CROSSCOUNTRY MORTGAGE, LLC",
+      "grantee": "BRANDON R GOWER",
+      "amount": null,
+      "legal": "",
+      "clerk_url": "https://clerk.summitoh.net/PublicSite/CaseDetail.aspx?CaseNo=CV-2026-12-5663&Suffix=&Type=",
+      "prop_address": "3231 Brentwood Drive",
+      "prop_city": "Akron",
+      "prop_state": "OH",
+      "prop_zip": "44312",
+      "mail_address": "3231 Brentwood Drive",
+      "mail_city": "Akron",
+      "mail_state": "OH",
+      "mail_zip": "44312",
       "score": 70,
       "flags": [
         "Pre-foreclosure",
